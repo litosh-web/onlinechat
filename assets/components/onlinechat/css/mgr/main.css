@@ -1,0 +1,22 @@
+#onlinechat-panel-home-div {
+  margin: 20px 15px 20px;
+}
+#onlinechat-panel-home-div table th {
+  font-weight: bold;
+}
+#onlinechat-panel-home-div table .th-message {
+  width: 100%;
+}
+#onlinechat-panel-home-div table .onlinechat-remove {
+  color: red;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+}
+#onlinechat-panel-home-div h2 {
+  color: #555555;
+  font: normal 25px "Helvetica Neue", Helvetica, Arial, Tahoma, sans-serif;
+  margin: 0 0 8px -1px;
+}
+
+/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,13 @@
+Changelog for onlineChat.
+
+1.0.1-pl
+==============
+
+- fixed copy link
+
+
+1.0.0-pl
+==============
+
+- Initial release
+- Added protection from modstore.pro

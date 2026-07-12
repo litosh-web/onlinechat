@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model package="onlinechat" baseClass="xPDOObject" platform="mysql" defaultEngine="InnoDB" phpdoc-package="onlinechat"
+       version="1.1">
+
+    <object class="onlineChatUsers" table="onlinechat_users" extends="xPDOSimpleObject">
+        <field key="hash" dbtype="text" phptype="string" null="false" default=""/>
+        <field key="username" dbtype="text" phptype="string" null="false" default=""/>
+    </object>
+
+    <object class="onlineChatMessages" table="onlinechat_messages" extends="xPDOSimpleObject">
+        <field key="hash" dbtype="text" phptype="string" null="false" default=""/>
+        <field key="message" dbtype="text" phptype="string" null="false" default=""/>
+        <field key="time" dbtype="int" phptype="integer" null="false" default=""/>
+    </object>
+
+</model>
